@@ -31,6 +31,18 @@
       "homepage": "https://github.com/psyb0t/aigate"
     },
     {
+      "name": "assctl",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/psyb0t/assctl",
+        "path": ".agents"
+      },
+      "description": "Create, validate, edit, and theme ASS subtitles.",
+      "license": "MIT",
+      "category": "video-processing",
+      "homepage": "https://github.com/psyb0t/assctl"
+    },
+    {
       "name": "audiolla",
       "source": {
         "source": "git-subdir",
@@ -833,6 +845,18 @@
       "license": "WTFPL",
       "category": "media-processing",
       "homepage": "https://github.com/psyb0t/docker-mediaproc"
+    },
+    {
+      "name": "modembox",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/psyb0t/docker-modembox",
+        "path": ".agents"
+      },
+      "description": "USB cellular modem control for SMS, calls, audio, and AT commands.",
+      "license": "AGPL-3.0-only",
+      "category": "communication",
+      "homepage": "https://github.com/psyb0t/docker-modembox"
     },
     {
       "name": "monero",

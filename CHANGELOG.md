@@ -2,6 +2,11 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v1.16.0 (2026-12-07)
+
+- Added assctl to the Claude Code and Codex marketplaces, under Media, for creating, validating, editing and theming ASS subtitles.
+- Added modembox to the Claude Code and Codex marketplaces, under Communication, for USB cellular modem control: SMS, calls, audio and AT commands.
+
 ## v1.15.0 (2026-11-22)
 
 - Added KeePassBox to the Claude Code and Codex marketplaces for managing KeePass vaults, entries, and TOTP.

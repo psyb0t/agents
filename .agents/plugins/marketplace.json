@@ -33,6 +33,20 @@
       "description": "Self-hosted AI platform behind one OpenAI-compatible endpoint: inference routing across cloud and local providers, MCP tool use, browser automation, image/speech/transcription, object storage, agentic code execution, web search, email and Telegram gateways, and a web UI."
     },
     {
+      "name": "assctl",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/psyb0t/assctl",
+        "path": ".agents"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Media",
+      "description": "Create, validate, edit, and theme ASS subtitles."
+    },
+    {
       "name": "audiolla",
       "source": {
         "source": "git-subdir",
@@ -996,6 +1010,20 @@
       },
       "category": "Communication",
       "description": "Read, search, organize, draft, reply and send mail across IMAP/SMTP accounts through REST or MCP with scoped tokens."
+    },
+    {
+      "name": "modembox",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/psyb0t/docker-modembox",
+        "path": ".agents"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Communication",
+      "description": "USB cellular modem control for SMS, calls, audio, and AT commands."
     },
     {
       "name": "mediaproc",

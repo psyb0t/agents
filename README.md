@@ -3,7 +3,7 @@
 [![version](https://raw.githubusercontent.com/psyb0t/agents/badges/version.svg)](https://github.com/psyb0t/agents/releases)
 [![license](https://raw.githubusercontent.com/psyb0t/agents/badges/license.svg)](LICENSE)
 
-94 Codex plugins and 93 Claude plugins. One `marketplace add`. Then go ahead and tell your agent to place a
+96 Codex plugins and 95 Claude plugins. One `marketplace add`. Then go ahead and tell your agent to place a
 trade on MetaTrader, rip the stems out of a track, transmit FM off a Raspberry
 Pi Zero, read your unread mail, post to Telegram from a real userbot account,
 forecast a time series, watch for military aircraft overhead, or drive a browser
@@ -103,6 +103,7 @@ Storage, tunnels, mounts, proxies: the plumbing.
 
 Audio, video, speech. Generate it, mangle it, transcribe it.
 
+- **[`assctl`](https://github.com/psyb0t/assctl)**: Create, validate, edit, and theme ASS subtitles.
 - **[`audiolla`](https://github.com/psyb0t/docker-audiolla)**: Self-hosted audio-production API: stem separation, mastering, MIR analysis, DSP chains, MIDI, and AI restoration over REST and MCP.
 - **[`flickies`](https://github.com/psyb0t/docker-flickies)**: Self-hosted video toolkit: lipsync, face restore, and ffmpeg ops (trim, concat, transcode, scale) via REST and MCP.
 - **[`mediaproc`](https://github.com/psyb0t/docker-mediaproc)**: Media processing over SSH: ffmpeg, sox, and ImageMagick for video/audio transcoding and image manipulation inside a locked-down lockbox container.
@@ -124,6 +125,7 @@ Market data, order entry, and wallets, self-hosted.
 Mail and messaging as an API your agent can drive.
 
 - **[`mailbox`](https://github.com/psyb0t/docker-mailbox)**: Scoped IMAP/SMTP access over HTTP and MCP: read, organize, draft, reply and send mail.
+- **[`modembox`](https://github.com/psyb0t/docker-modembox)**: Control USB cellular modems for SMS, calls, audio, and AT commands.
 - **[`telethon-plus`](https://github.com/psyb0t/docker-telethon-plus)**: HTTP + MCP control plane over a real Telegram MTProto userbot (Telethon): send/read/edit/delete/forward messages, dialogs, entities, media, chat admin, and polls, plus an incoming-message webhook.
 
 ### Data
