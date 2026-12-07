@@ -1012,6 +1012,20 @@
       "description": "Read, search, organize, draft, reply and send mail across IMAP/SMTP accounts through REST or MCP with scoped tokens."
     },
     {
+      "name": "market-range-forecaster",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/psyb0t/market-range-forecaster",
+        "path": ".agents"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Finance",
+      "description": "Forecasts how far a market moves in the next hour, 4 hours and day from 15-minute bars: a likely range and a 90% limit, from a CLI-only Docker image."
+    },
+    {
       "name": "modembox",
       "source": {
         "source": "git-subdir",
