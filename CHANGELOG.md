@@ -2,6 +2,10 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v1.17.1 (2026-12-09)
+
+- The README no longer has an "Adding your own" section: this is my own catalog and it does not take entries from others.
+
 ## v1.17.0 (2026-12-07)
 
 - Added market-range-forecaster to the Claude Code and Codex marketplaces, under Finance. It forecasts how far a market moves in the next hour, 4 hours and day from 15-minute bars: a likely range and a 90% limit, from a CLI-only Docker image.

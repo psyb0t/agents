@@ -32,7 +32,6 @@ source repo, so you always get whatever that project last shipped.
   - [Hardware](#hardware)
   - [API clients](#api-clients)
 - [Calling them](#calling-them)
-- [Adding your own](#adding-your-own)
 - [License](#license)
 
 ## Install
@@ -213,27 +212,6 @@ In Codex a skill is `$<plugin>:<skill>`: `$loop:loop`, `$mailbox:mailbox`.
 
 Working inside one of the tool repos? Codex finds the skill on its own, no
 install needed, and it's plain `$<skill>`.
-
-## Adding your own
-
-Two catalog files, because the two clients read different schemas from
-different paths:
-
-| Client | File |
-|---|---|
-| Claude Code | `.claude-plugin/marketplace.json` |
-| Codex | `.agents/plugins/marketplace.json` |
-
-Most entries use a `git-subdir` source aimed at the repo's `.agents/` dir.
-`loop` is the odd one: its repo root *is* the plugin, so it uses a `url`
-source with no path. Don't reach for `git-subdir` there: it demands a `path`,
-and Codex throws out root-equivalent junk like `"."`, so the plugin just
-silently never exists.
-
-Everything lives in this one catalog instead of every repo shipping its own,
-because a marketplace registers under its `name`, and a second one claiming a
-name that's already taken either clobbers the first (Claude Code) or gets
-rejected flat out (Codex).
 
 ## License
 
