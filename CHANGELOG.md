@@ -2,6 +2,10 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v1.18.0 (2026-12-14)
+
+- Add `mql5com-skills` to both marketplaces for writing MetaTrader Workshop strategies, signals, levels and scanner buckets.
+
 ## v1.17.1 (2026-12-09)
 
 - The README no longer has an "Adding your own" section: this is my own catalog and it does not take entries from others.

@@ -3,7 +3,7 @@
 [![version](https://raw.githubusercontent.com/psyb0t/agents/badges/version.svg)](https://github.com/psyb0t/agents/releases)
 [![license](https://raw.githubusercontent.com/psyb0t/agents/badges/license.svg)](LICENSE)
 
-97 Codex plugins and 96 Claude plugins. One `marketplace add`. Then go ahead and tell your agent to place a
+98 Codex plugins and 97 Claude plugins. One `marketplace add`. Then go ahead and tell your agent to place a
 trade on MetaTrader, rip the stems out of a track, transmit FM off a Raspberry
 Pi Zero, read your unread mail, post to Telegram from a real userbot account,
 forecast a time series, watch for military aircraft overhead, or drive a browser
@@ -118,6 +118,7 @@ Market data, order entry, and wallets, self-hosted.
 - **[`market-range-forecaster`](https://github.com/psyb0t/market-range-forecaster)**: Forecasts how far a market moves in the next hour, 4 hours and day from 15-minute bars: a likely range and a 90% limit, from a CLI-only Docker image.
 - **[`mt5-httpapi`](https://github.com/psyb0t/mt5-httpapi)**: MetaTrader 5 trading via REST: market data, orders, positions, history, and server-side technical analysis.
 - **[`mql-compiler`](https://github.com/psyb0t/docker-mql-compiler)**: Compile MQL4 and MQL5 sources to .ex4/.ex5 on Linux with MetaEditor under Wine in Docker, and read the compiler's errors.
+- **[`mql5com-skills`](https://github.com/psyb0t/mql5com-skills)**: Write MetaTrader Workshop strategies, signals, levels and scanner buckets.
 - **[`wickworks`](https://github.com/psyb0t/docker-wickworks)**: Stateless OHLC primitives service: candlestick bars in, technical indicators and Smart-Money-Concepts objects out, over REST and MCP.
 
 ### Communication

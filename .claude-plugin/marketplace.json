@@ -895,6 +895,18 @@
       "homepage": "https://github.com/psyb0t/docker-mql-compiler"
     },
     {
+      "name": "mql5com-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/psyb0t/mql5com-skills",
+        "path": ".agents"
+      },
+      "description": "Write MetaTrader Workshop strategies, signals, levels and scanner buckets.",
+      "license": "MIT-0",
+      "category": "trading",
+      "homepage": "https://github.com/psyb0t/mql5com-skills"
+    },
+    {
       "name": "mt5-httpapi",
       "source": {
         "source": "git-subdir",

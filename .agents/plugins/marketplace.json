@@ -1082,6 +1082,20 @@
       "description": "Compile MQL4 and MQL5 sources to .ex4/.ex5 on Linux with MetaEditor under Wine in Docker, and read the compiler's errors."
     },
     {
+      "name": "mql5com-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/psyb0t/mql5com-skills",
+        "path": ".agents"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Finance",
+      "description": "Write MetaTrader Workshop strategies, signals, levels and scanner buckets."
+    },
+    {
       "name": "mt5-httpapi",
       "source": {
         "source": "git-subdir",
