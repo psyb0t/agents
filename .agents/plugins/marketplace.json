@@ -998,6 +998,20 @@
       "description": "Manage KeePass vaults, entries, and TOTP through KeePassBox."
     },
     {
+      "name": "linksosmol",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/psyb0t/linksosmol",
+        "path": ".agents"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Infrastructure",
+      "description": "Manage short links and configurable redirects on a linksosmol server."
+    },
+    {
       "name": "mailbox",
       "source": {
         "source": "git-subdir",

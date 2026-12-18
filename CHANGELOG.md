@@ -2,6 +2,10 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v1.19.0 (2026-12-18)
+
+- Add linksosmol to the Codex and Claude Code marketplaces for managing short links and redirects.
+
 ## v1.18.0 (2026-12-14)
 
 - Add `mql5com-skills` to both marketplaces for writing MetaTrader Workshop strategies, signals, levels and scanner buckets.

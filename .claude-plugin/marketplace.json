@@ -823,6 +823,18 @@
       "homepage": "https://github.com/psyb0t/docker-keepassbox"
     },
     {
+      "name": "linksosmol",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/psyb0t/linksosmol",
+        "path": ".agents"
+      },
+      "description": "Manage short links and configurable redirects on a linksosmol server.",
+      "license": "MIT",
+      "category": "infrastructure",
+      "homepage": "https://psyb0t.github.io/linksosmol/"
+    },
+    {
       "name": "mailbox",
       "source": {
         "source": "git-subdir",
